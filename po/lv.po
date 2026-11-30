@@ -22,7 +22,7 @@ msgstr ""
 msgid ""
 "Encoding to be used to open files (leave empty to open files in the encoding"
 " dialog)"
-msgstr "Kodējums, ar ko atvērt failus (atstājiet tukšu, lai failus atvērtu kodējuma dialoglodziņā)"
+msgstr "Kodējums, ar ko atvērt datnes (atstājiet tukšu, lai datnes atvērtu kodējuma dialoglodziņā)"
 
 #: mousepad/mousepad-application.c:159
 msgid "ENCODING"
@@ -30,7 +30,7 @@ msgstr "KODĒJUMS"
 
 #: mousepad/mousepad-application.c:163
 msgid "Display a list of possible encodings to open files"
-msgstr "Rādīt iespējamo kodējumu sarakstu failu atvēršanai"
+msgstr "Rādīt iespējamo kodējumu sarakstu datņu atvēršanai"
 
 #: mousepad/mousepad-application.c:167
 msgid ""
@@ -70,7 +70,7 @@ msgstr "Izdrukāt versijas informāciju un iziet"
 
 #: mousepad/mousepad-application.c:193
 msgid "[FILES...]"
-msgstr "[FAILI...]"
+msgstr "[DATNES...]"
 
 #. this option is added separately using g_strdup_printf() for the
 #. description, to be sure
@@ -80,7 +80,7 @@ msgstr "[FAILI...]"
 #: mousepad/mousepad-application.c:407
 #, c-format
 msgid "File opening mode: \"%s\", \"%s\" or \"%s\" (open tabs in a new window)"
-msgstr "Failu atvēršanas režīms: „%s”, „%s” vai „%s” (atvērt cilnes jaunā logā)"
+msgstr "Datņu atvēršanas režīms: „%s”, „%s” vai „%s” (atvērt cilnes jaunā logā)"
 
 #: mousepad/mousepad-application.c:410
 msgid "MODE"
@@ -98,7 +98,7 @@ msgstr "Lūdzu, ziņojiet par kļūdām <%s>."
 #: mousepad/mousepad-application.c:1577
 #, c-format
 msgid "%s | Authors: %s | Filename: %s"
-msgstr "%s | Autori: %s | Faila nosaukums: %s"
+msgstr "%s | Autori: %s | Datnes nosaukums: %s"
 
 #: mousepad/mousepad-dialogs.c:69 org.xfce.mousepad.appdata.xml.in:8
 msgid "Mousepad is a simple text editor for the Xfce desktop environment"
@@ -161,7 +161,7 @@ msgstr "Vai pirms aizvēršanas vēlaties saglabāt izmaiņas?"
 
 #: mousepad/mousepad-dialogs.c:384
 msgid "The document is read-only, do you want to save it as another file?"
-msgstr "Dokuments ir tikai lasāms. Vai vēlaties to saglabāt kā citu failu?"
+msgstr "Dokuments ir tikai lasāms. Vai vēlaties to saglabāt kā citu datni?"
 
 #. setup CSD titlebar
 #: mousepad/mousepad-dialogs.c:392 mousepad/mousepad-dialogs.c:532
@@ -176,7 +176,7 @@ msgstr "_Nesaglabāt"
 msgid ""
 "If you don't save this read-only document as another file, all the changes "
 "will be lost."
-msgstr "Ja šo tikai lasāmo dokumentu nesaglabāsiet kā citu failu, visas izmaiņas tiks zaudētas."
+msgstr "Ja šo tikai lasāmo dokumentu nesaglabāsiet kā citu datni, visas izmaiņas tiks zaudētas."
 
 #: mousepad/mousepad-dialogs.c:415
 msgid "If you don't save the document, all the changes will be lost."
@@ -199,7 +199,7 @@ msgstr "Dokuments ir mainīts ārpus redaktora. Vai vēlaties to pārlādēt no 
 
 #: mousepad/mousepad-dialogs.c:469
 msgid "You have unsaved changes. If you revert the file, they will be lost."
-msgstr "Jums ir nesaglabātas izmaiņas. Ja failu atjaunosiet, tās tiks zaudētas."
+msgstr "Jums ir nesaglabātas izmaiņas. Ja datņu atjaunosiet, tās tiks zaudētas."
 
 #. setup CSD titlebar
 #: mousepad/mousepad-dialogs.c:487
@@ -212,14 +212,14 @@ msgstr "Vai pirms pārlādēšanas vēlaties saglabāt izmaiņas?"
 
 #: mousepad/mousepad-dialogs.c:538
 msgid "If you revert the file, all unsaved changes will be lost."
-msgstr "Ja failu atjaunosiet, visas nesaglabātās izmaiņas tiks zaudētas."
+msgstr "Ja datņu atjaunosiet, visas nesaglabātās izmaiņas tiks zaudētas."
 
 #: mousepad/mousepad-dialogs.c:576
 #, c-format
 msgid ""
 "The file seems to be encoded in %s, but you have chosen %s encoding. Do you "
 "confirm this choice?"
-msgstr "Šķiet, ka fails ir kodējumā %s, taču jūs izvēlējāties kodējumu %s. Vai apstiprināt šo izvēli?"
+msgstr "Šķiet, ka datne ir kodējumā %s, taču jūs izvēlējāties kodējumu %s. Vai apstiprināt šo izvēli?"
 
 #: mousepad/mousepad-dialogs.c:586
 msgid "If not, the guessed encoding will be used."
@@ -237,11 +237,11 @@ msgstr "Ja nē, visi šie dati tiks zaudēti."
 
 #: mousepad/mousepad-dialogs.c:863
 msgid "Please select a file"
-msgstr "Lūdzu, izvēlieties failu"
+msgstr "Lūdzu, izvēlieties datni"
 
 #: mousepad/mousepad-dialogs.c:906
 msgid "Failed to prepare the temporary file for encoding tests"
-msgstr "Neizdevās sagatavot pagaidu failu kodējuma pārbaudēm"
+msgstr "Neizdevās sagatavot pagaidu datņu kodējuma pārbaudēm"
 
 #: mousepad/mousepad-dialogs.c:969 mousepad/mousepad-dialogs.c:1042
 msgid "Open encoding dialog"
@@ -266,11 +266,11 @@ msgstr "Rādīt visus kodējumus"
 
 #: mousepad/mousepad-dialogs.c:1126
 msgid "Text Files"
-msgstr "Teksta faili"
+msgstr "Teksta datnes"
 
 #: mousepad/mousepad-dialogs.c:1132
 msgid "All Files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #. create the dialog
 #: mousepad/mousepad-dialogs.c:1151
@@ -280,7 +280,7 @@ msgstr "Saglabāt kā"
 #. create new file chooser dialog
 #: mousepad/mousepad-dialogs.c:1226
 msgid "Open File"
-msgstr "Atvērt failu"
+msgstr "Atvērt datni"
 
 #. add button
 #: mousepad/mousepad-dialogs.c:1234
@@ -324,7 +324,7 @@ msgstr "Saglabāt _kā"
 
 #: mousepad/mousepad-dialogs.h:37
 msgid "Re_vert"
-msgstr "Atjaun_ot"
+msgstr "_Atgriezt"
 
 #: mousepad/mousepad-dialogs.h:38 mousepad/resources/gtk/menus-common.ui:72
 msgid "Re_load"
@@ -690,12 +690,12 @@ msgstr[2] "%d atbilsmju"
 
 #: mousepad/mousepad-statusbar.c:121
 msgid "Choose a filetype"
-msgstr "Izvēlieties faila tipu"
+msgstr "Izvēlieties datnes tipu"
 
 #. language/filetype
 #: mousepad/mousepad-statusbar.c:127 mousepad/mousepad-statusbar.c:275
 msgid "Filetype: None"
-msgstr "Faila tips: nav"
+msgstr "Datnes tips: nav"
 
 #: mousepad/mousepad-statusbar.c:160
 msgid "Toggle the overwrite mode"
@@ -719,7 +719,7 @@ msgstr "Rinda: %d Kolonna: %d"
 #: mousepad/mousepad-statusbar.c:278
 #, c-format
 msgid "Filetype: %s"
-msgstr "Faila tips: %s"
+msgstr "Datnes tips: %s"
 
 #. add the label with the root warning
 #: mousepad/mousepad-window.c:1162
@@ -744,7 +744,7 @@ msgstr "Izmantot „%s” kā veidni"
 msgid ""
 "No template files found in\n"
 "'%s'"
-msgstr "Mapē\n„%s” nav atrasts neviens veidnes fails"
+msgstr "Mapē\n„%s” nav atrasta neviena veidnes datne"
 
 #: mousepad/mousepad-window.c:3646
 #, c-format
@@ -765,11 +765,11 @@ msgstr "_Citi..."
 
 #: mousepad/mousepad-window.c:3807
 msgid "Revert to the saved version of the file"
-msgstr "Atjaunot saglabāto faila versiju"
+msgstr "Atjaunot saglabāto datnes versiju"
 
 #: mousepad/mousepad-window.c:3813 mousepad/resources/gtk/menus-common.ui:73
 msgid "Reload file from disk"
-msgstr "Pārlādēt failu no diska"
+msgstr "Pārlādēt datni no diska"
 
 #: mousepad/mousepad-window.c:3819
 msgid "Leave fullscreen mode"
@@ -820,11 +820,11 @@ msgstr "Neizdevās izdrukāt dokumentu"
 
 #: mousepad/resources/gtk/menus.ui:19
 msgid "_File"
-msgstr "_Fails"
+msgstr "_Datne"
 
 #: mousepad/resources/gtk/menus.ui:20
 msgid "File menu"
-msgstr "Izvēlne „Fails”"
+msgstr "Izvēlne „Datne”"
 
 #: mousepad/resources/gtk/menus.ui:27
 msgid "New _Window"
@@ -848,7 +848,7 @@ msgstr "Atvērt n_esen lietotu"
 
 #: mousepad/resources/gtk/menus.ui:44
 msgid "Open a recently used file"
-msgstr "Atvērt nesen izmantotu failu"
+msgstr "Atvērt nesen izmantotu datni"
 
 #: mousepad/resources/gtk/menus.ui:50
 msgid "Clear _History"
@@ -856,7 +856,7 @@ msgstr "Notīrīt _vēsturi"
 
 #: mousepad/resources/gtk/menus.ui:51
 msgid "Clear the recently used files history"
-msgstr "Notīrīt nesen izmantoto failu vēsturi"
+msgstr "Notīrīt nesen izmantoto datņu vēsturi"
 
 #: mousepad/resources/gtk/menus.ui:68
 msgid "Save A_ll"
@@ -1078,7 +1078,7 @@ msgstr "Nospiežot tabulācijas taustiņu, ievietot atstarpes"
 
 #: mousepad/resources/gtk/menus.ui:300
 msgid "_Filetype"
-msgstr "_Faila tips"
+msgstr "_Datnes tips"
 
 #: mousepad/resources/gtk/menus.ui:301
 msgid "Language to use for syntax highlighting"
@@ -1090,7 +1090,7 @@ msgstr "Vienkāršs teksts"
 
 #: mousepad/resources/gtk/menus.ui:305
 msgid "No filetype"
-msgstr "Nav faila tipa"
+msgstr "Nav datnes tipa"
 
 #: mousepad/resources/gtk/menus.ui:314
 msgid "Line E_nding"
@@ -1118,7 +1118,7 @@ msgstr "Rakstīt Unicode B_OM"
 
 #: mousepad/resources/gtk/menus.ui:339
 msgid "Store the byte-order mark in the file"
-msgstr "Saglabāt failā baitu secības zīmi"
+msgstr "Saglabāt datnē baitu secības zīmi"
 
 #: mousepad/resources/gtk/menus.ui:343
 msgid "_Viewer Mode"
@@ -1182,7 +1182,7 @@ msgstr "_Atvērt..."
 
 #: mousepad/resources/gtk/menus-common.ui:46
 msgid "Open a file"
-msgstr "Atvērt failu"
+msgstr "Atvērt datni"
 
 #: mousepad/resources/gtk/menus-common.ui:55
 msgid "Save the current document"
@@ -1194,7 +1194,7 @@ msgstr "Saglabāt _kā..."
 
 #: mousepad/resources/gtk/menus-common.ui:64
 msgid "Save current document as another file"
-msgstr "Saglabāt pašreizējo dokumentu kā citu failu"
+msgstr "Saglabāt pašreizējo dokumentu kā citu datni"
 
 #: mousepad/resources/gtk/menus-common.ui:82
 msgid "_Detach Tab"
@@ -1282,7 +1282,7 @@ msgstr "Doties uz noteiktu vietu dokumentā"
 
 #: mousepad/resources/gtk/menus-common.ui:186
 msgid "_Fullscreen"
-msgstr "_Pilnekrāna režīms"
+msgstr "_Pilnekrāns"
 
 #: mousepad/resources/gtk/menus-common.ui:235
 msgid "Paste _Special"
@@ -1651,7 +1651,7 @@ msgstr "Klienta puses noformējums (vajadzīga pārstartēšana)"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:777
 msgid "Show full filename in title bar"
-msgstr "Rādīt virsraksta joslā pilnu faila nosaukumu"
+msgstr "Rādīt virsraksta joslā pilnu datnes nosaukumu"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:791
 msgid "Show application name in title bar"
@@ -1691,7 +1691,7 @@ msgstr "<b>Rīkjosla</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:982
 msgid "Always show tabs even with one file"
-msgstr "Vienmēr rādīt cilnes, pat ja ir viens fails"
+msgstr "Vienmēr rādīt cilnes, pat ja ir viena datne"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:996
 msgid "Expand tabs to fill available space"
@@ -1703,7 +1703,7 @@ msgstr "Cilņu pārslēgšana pa apli"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1030
 msgid "Open files in:"
-msgstr "Atvērt failus:"
+msgstr "Atvērt datnes:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1074
 msgid "<b>Notebook Tabs</b>"
@@ -1715,7 +1715,7 @@ msgstr "Logs"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1124
 msgid "Ensure new line at file end"
-msgstr "Nodrošināt jaunu rindu faila beigās"
+msgstr "Nodrošināt jaunu rindu datnes beigās"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1138
 msgid "Make a copy with '~' suffix"
@@ -1723,7 +1723,7 @@ msgstr "Izveidot kopiju ar galotni „~”"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1155
 msgid "<b>File Saving</b>"
-msgstr "<b>Failu saglabāšana</b>"
+msgstr "<b>Datņu saglabāšana</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1188
 msgid "Session restore:"
@@ -1737,7 +1737,7 @@ msgstr "Ja izvēlēts „nesaglabātus dokumentus” vai „vienmēr”, Mousepa
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1233
 msgid "Recent file menu length:"
-msgstr "Neseno failu izvēlnes garums:"
+msgstr "Neseno datņu izvēlnes garums:"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1245
 msgid "'0' disables and wipes recent history"
@@ -1753,7 +1753,7 @@ msgstr "<b>Vēsture</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1341
 msgid "File monitoring"
-msgstr "Failu uzraudzība"
+msgstr "Datņu uzraudzība"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1351
 msgid "Automatic reloading"
@@ -1769,7 +1769,7 @@ msgstr "<b>Dažādi</b>"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1436
 msgid "File"
-msgstr "Fails"
+msgstr "Datne"
 
 #: mousepad/resources/ui/mousepad-prefs-dialog.ui:1463
 msgid "Plugins"
@@ -1793,13 +1793,13 @@ msgstr "Noklusējuma valoda:"
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:46
 msgid "Shortcuts Editor"
-msgstr "Īsinājumtaustiņu redaktors"
+msgstr "Saīsņu redaktors"
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:47
 msgid ""
 "The shortcuts editor is available here as a popover or as a dialog below the"
 " preferences in the menu bar."
-msgstr "Īsinājumtaustiņu redaktors šeit pieejams kā uznirstošs logs vai kā dialoglodziņš izvēļņu joslā zem iestatījumiem."
+msgstr "Saīsņu redaktors šeit pieejams kā uznirstošs logs vai kā dialoglodziņš izvēļņu joslā zem iestatījumiem."
 
 #: plugins/shortcuts-plugin/mousepad-plugin-shortcuts.c:49
 msgid "Application"
@@ -1820,16 +1820,16 @@ msgstr "Dažādi"
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:591
 msgid "Mousepad Shortcuts"
-msgstr "Mousepad īsinājumtaustiņi"
+msgstr "Mousepad saīsnes"
 
 #. add the shortcuts menu entry
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:640
 msgid "Shortcuts..."
-msgstr "Īsinājumtaustiņi..."
+msgstr "Saīsnes..."
 
 #: plugins/shortcuts-plugin/shortcuts-plugin.c:644
 msgid "Show the shortcuts dialog"
-msgstr "Rādīt īsinājumtaustiņu dialoglodziņu"
+msgstr "Rādīt saīsņu dialoglodziņu"
 
 #: org.xfce.mousepad.desktop.in:4 org.xfce.mousepad.appdata.xml.in:7
 msgid "Mousepad"
@@ -1864,7 +1864,7 @@ msgid ""
 "Mousepad aims to be an easy-to-use and fast editor. Our target is an editor "
 "for quickly editing text files, not a development environment or an editor "
 "with a huge bunch of plugins."
-msgstr "Mousepad mērķis ir būt viegli lietojamam un ātram redaktoram. Mēs veidojam redaktoru ātrai teksta failu rediģēšanai, nevis izstrādes vidi vai redaktoru ar milzīgu spraudņu kaudzi."
+msgstr "Mousepad mērķis ir būt viegli lietojamam un ātram redaktoram. Mēs veidojam redaktoru ātrai teksta datņu rediģēšanai, nevis izstrādes vidi vai redaktoru ar milzīgu spraudņu kaudzi."
 
 #: org.xfce.mousepad.appdata.xml.in:15
 msgid ""
