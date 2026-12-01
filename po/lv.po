@@ -199,7 +199,7 @@ msgstr "Dokuments ir mainīts ārpus redaktora. Vai vēlaties to pārlādēt no 
 
 #: mousepad/mousepad-dialogs.c:469
 msgid "You have unsaved changes. If you revert the file, they will be lost."
-msgstr "Jums ir nesaglabātas izmaiņas. Ja datņu atjaunosiet, tās tiks zaudētas."
+msgstr "Jums ir nesaglabātas izmaiņas. Ja datni atjaunosiet, tās tiks zaudētas."
 
 #. setup CSD titlebar
 #: mousepad/mousepad-dialogs.c:487
@@ -212,7 +212,7 @@ msgstr "Vai pirms pārlādēšanas vēlaties saglabāt izmaiņas?"
 
 #: mousepad/mousepad-dialogs.c:538
 msgid "If you revert the file, all unsaved changes will be lost."
-msgstr "Ja datņu atjaunosiet, visas nesaglabātās izmaiņas tiks zaudētas."
+msgstr "Ja datni atjaunosiet, visas nesaglabātās izmaiņas tiks zaudētas."
 
 #: mousepad/mousepad-dialogs.c:576
 #, c-format
@@ -241,7 +241,7 @@ msgstr "Lūdzu, izvēlieties datni"
 
 #: mousepad/mousepad-dialogs.c:906
 msgid "Failed to prepare the temporary file for encoding tests"
-msgstr "Neizdevās sagatavot pagaidu datņu kodējuma pārbaudēm"
+msgstr "Neizdevās sagatavot pagaidu datni kodējuma pārbaudēm"
 
 #: mousepad/mousepad-dialogs.c:969 mousepad/mousepad-dialogs.c:1042
 msgid "Open encoding dialog"
