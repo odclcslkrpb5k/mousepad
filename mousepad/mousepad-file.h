@@ -125,6 +125,15 @@ mousepad_file_open (MousepadFile *file,
                     gboolean make_valid,
                     GError **error);
 
+/* the exact bytes a save would write (line endings, encoding, BOM applied),
+ * except that the final end of line is added only if @add_last_eol is TRUE */
+gboolean
+mousepad_file_get_save_contents (MousepadFile *file,
+                                 gboolean add_last_eol,
+                                 gchar **contents,
+                                 gsize *length,
+                                 GError **error);
+
 gboolean
 mousepad_file_save (MousepadFile *file,
                     gboolean forced,

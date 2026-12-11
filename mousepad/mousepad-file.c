@@ -1193,6 +1193,7 @@ mousepad_file_replace_contents (MousepadFile *m_file,
 
 static gboolean
 mousepad_file_prepare_save_contents (MousepadFile *file,
+                                     gboolean add_last_eol,
                                      gchar **out_contents,
                                      gsize *out_length,
                                      gchar **out_eol,
@@ -1232,7 +1233,7 @@ mousepad_file_prepare_save_contents (MousepadFile *file,
     }
 
   /* add line ending at end of last line if not present */
-  if (length > 0 && MOUSEPAD_SETTING_GET_BOOLEAN (ADD_LAST_EOL))
+  if (length > 0 && add_last_eol)
     {
       switch (file->line_ending)
         {
@@ -1317,6 +1318,32 @@ mousepad_file_prepare_save_contents (MousepadFile *file,
 
 
 gboolean
+mousepad_file_get_save_contents (MousepadFile *file,
+                                 gboolean add_last_eol,
+                                 gchar **contents,
+                                 gsize *length,
+                                 GError **error)
+{
+  MousepadEncoding encoding;
+  gboolean succeed;
+
+  g_return_val_if_fail (MOUSEPAD_IS_FILE (file), FALSE);
+  g_return_val_if_fail (contents != NULL && length != NULL, FALSE);
+  g_return_val_if_fail (error == NULL || *error == NULL, FALSE);
+
+  encoding = file->encoding;
+
+  succeed = mousepad_file_prepare_save_contents (file, add_last_eol, contents, length, NULL, error);
+
+  /* writing a BOM may normalize the encoding (UTF-7 -> UTF-8): only a real save may do that */
+  file->encoding = encoding;
+
+  return succeed;
+}
+
+
+
+gboolean
 mousepad_file_save (MousepadFile *file,
                     gboolean forced,
                     GError **error)
@@ -1329,7 +1356,7 @@ mousepad_file_save (MousepadFile *file,
   g_return_val_if_fail (error == NULL || *error == NULL, FALSE);
 
   /* prepare save contents */
-  if (!mousepad_file_prepare_save_contents (file, &contents, &length, &eol, error))
+  if (!mousepad_file_prepare_save_contents (file, MOUSEPAD_SETTING_GET_BOOLEAN (ADD_LAST_EOL), &contents, &length, &eol, error))
     return FALSE;
 
   /* write the buffer to the file */
@@ -1406,7 +1433,7 @@ mousepad_file_autosave_save (gpointer data)
   file->autosave_scheduled = FALSE;
 
   /* prepare save contents */
-  if (!mousepad_file_prepare_save_contents (file, &strcont, &length, NULL, &error))
+  if (!mousepad_file_prepare_save_contents (file, MOUSEPAD_SETTING_GET_BOOLEAN (ADD_LAST_EOL), &strcont, &length, NULL, &error))
     {
       g_warning ("Autosave failed: %s", error->message);
       g_error_free (error);
@@ -1589,7 +1616,7 @@ mousepad_file_autosave_save_sync (MousepadFile *file)
     perror = &error;
 
   /* prepare save contents */
-  if (!mousepad_file_prepare_save_contents (file, &contents, &length, NULL, perror)
+  if (!mousepad_file_prepare_save_contents (file, MOUSEPAD_SETTING_GET_BOOLEAN (ADD_LAST_EOL), &contents, &length, NULL, perror)
       && perror != NULL)
     {
       window = gtk_application_get_active_window (GTK_APPLICATION (g_application_get_default ()));
