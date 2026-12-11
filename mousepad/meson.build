@@ -96,6 +96,7 @@ executable(
   sources: xfce_revision_h,
   c_args: [
     '-DG_LOG_DOMAIN="@0@"'.format('Mousepad'),
+    '-DMOUSEPAD_APPLICATION_ID="@0@"'.format(get_option('application-id')),
   ],
   include_directories: [
     include_directories('..'),
@@ -110,6 +111,7 @@ executable(
   ],
   install: true,
   install_dir: get_option('prefix') / get_option('bindir'),
+  install_rpath: get_option('install-rpath') ? get_option('prefix') / get_option('libdir') : '',
 )
 
 install_data('org.xfce.mousepad.gschema.xml', install_dir: gio_schemasdir)

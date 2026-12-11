@@ -41,6 +41,20 @@ option(
 )
 
 option(
+  'install-rpath',
+  type: 'boolean',
+  value: false,
+  description: 'Set an rpath to libmousepad on the installed executable (for installs to a prefix outside the linker path, e.g. ~/.local)',
+)
+
+option(
+  'application-id',
+  type: 'string',
+  value: 'org.xfce.mousepad',
+  description: 'D-Bus application id; give a side-by-side build its own so it does not hand files to a running system Mousepad',
+)
+
+option(
   'test-plugin',
   type: 'feature',
   value: 'disabled',

@@ -42,7 +42,9 @@ main (gint argc,
 
   /* create the application */
   application = g_object_new (MOUSEPAD_TYPE_APPLICATION,
-                              "application-id", MOUSEPAD_ID,
+                              "application-id", MOUSEPAD_APPLICATION_ID,
+                              /* not derived from the id: menus are loaded from here */
+                              "resource-base-path", "/org/xfce/mousepad",
                               "flags", G_APPLICATION_HANDLES_COMMAND_LINE | G_APPLICATION_HANDLES_OPEN,
                               NULL);
 
