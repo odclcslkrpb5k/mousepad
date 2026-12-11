@@ -1,0 +1,12 @@
+	<!-- Markdown (added by mousepad-dev extras/styles/install-markdown-styles.sh):
+	     markdown.lang maps to these def: styles, which this scheme lacked -->
+	<style name="def:heading"                 foreground="blue_light" bold="true" />
+	<style name="def:emphasis"                italic="true" />
+	<style name="def:strong-emphasis"         bold="true" />
+	<style name="def:inline-code"             foreground="yellow" />
+	<style name="def:preformatted-section"    foreground="yellow" />
+	<style name="def:list-marker"             foreground="pink" bold="true" />
+	<style name="def:link-text"               foreground="cyan" />
+	<style name="def:link-destination"        foreground="text_contrast_medium" underline="true" />
+	<style name="def:link-symbol"             foreground="pink" />
+	<style name="def:thematic-break"          foreground="text_contrast_medium" bold="true" />
