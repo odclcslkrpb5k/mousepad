@@ -58,6 +58,11 @@ endif
 plugin_deps += {'shortcuts': deps}
 enable_plugin += {'shortcuts': deps[-1].found()}
 
+deps = base_deps
+deps += gio
+plugin_deps += {'git-gutter': deps}
+enable_plugin += {'git-gutter': not get_option('git-gutter-plugin').disabled()}
+
 plugin_deps += {'test': base_deps}
 enable_plugin += {'test': not get_option('test-plugin').disabled()}
 
